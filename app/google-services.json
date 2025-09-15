@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903493146358",
+    "project_id": "track-maintenance-c78a4",
+    "storage_bucket": "track-maintenance-c78a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903493146358:android:d353a0142d76adaa3ffed7",
+        "android_client_info": {
+          "package_name": "com.example.trackmaintenance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCiOExvhAMA0TN9gkwYa4Xst3bDjrypwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
